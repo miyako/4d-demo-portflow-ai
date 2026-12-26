@@ -52,17 +52,17 @@ The main ones: no hand-driven GUI testing; the World Port Index returned HTTP 50
 
 ## Tokens and work time
 <!-- metrics -->
-Model: Claude Sonnet 5.6 in Claude Code, one session, no subagents. Measured from the session transcript at 2026-12-26 18:14 JST.
+Model: Claude Sonnet 5.6 in Claude Code, one session, no subagents. Measured from the session transcript at 2026-12-26 18:16 JST.
 
 | Tokens | Assignment (from 17:52 JST) | Whole session (from 17:47) |
 |---|---:|---:|
-| Input, uncached | 100 | 116 |
-| Input, written to cache | 269,670 | 300,128 |
-| Input, read from cache | 12,270,209 | 12,706,589 |
-| Output | 141,649 | 145,395 |
-| **Total** | **12,681,628** | **13,152,228** |
+| Input, uncached | 106 | 122 |
+| Input, written to cache | 275,227 | 305,685 |
+| Input, read from cache | 13,335,879 | 13,772,259 |
+| Output | 143,073 | 146,819 |
+| **Total** | **13,754,285** | **14,224,885** |
 
-**Work time:** 22 minutes of elapsed time for the assignment (includes tool runs). The whole session also set up OpenRouter before the assignment.
+**Work time:** 24 minutes of elapsed time for the assignment (includes tool runs). The whole session also set up OpenRouter before the assignment.
 
 Requests made after the measurement, such as the final report, are not included.
 <!-- /metrics -->

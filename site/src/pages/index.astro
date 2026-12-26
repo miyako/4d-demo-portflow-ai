@@ -10,6 +10,11 @@ const features = [
   ["search.png", "Search the whole operation", "Port calls, cargo, customs and invoices with combined filters, saved searches and CSV export. Results open the record behind them."],
   ["planner-dark.png", "Yours, day or night", "System, light or dark appearance, three themes, accent colours and list density. Printed documents keep their own styling."],
 ];
+const pillars = [
+  ["plan", "Plan", "Conflict-checked berth bookings, equipment and crews, wind forecast beside the plan.", "Illustration of a quay with two moored ships and a third approaching a marked empty berth"],
+  ["control", "Control", "Customs holds, cargo yard capacity and lifecycle gates that stop mistakes before they are saved.", "Illustration of a lowered barrier and padlocked containers beside an inspection booth"],
+  ["bill", "Bill", "Dues, berthage, services, demurrage and despatch, frozen on the invoice as issued.", "Illustration of a sealed invoice with coins and a small cargo ship"],
+];
 const docs = [["invoice.pdf","Invoice"],["port-call-dossier.pdf","Port-call dossier"],["berth-plan.pdf","Berth plan"],["agent-statement.pdf","Agent statement"]];
 ---
 <Base title="PortFlow · port operations in native 4D" description="Berth planning, port calls, cargo, customs and billing for a small independent port. A native 4D desktop application.">
@@ -25,6 +30,11 @@ const docs = [["invoice.pdf","Invoice"],["port-call-dossier.pdf","Port-call doss
     </div>
   </header>
   <main class="wrap">
+    <div class="pillars">
+      {pillars.map(([art, title, text, alt]) => (
+        <div><img src={`${base}art/${art}.jpg`} alt={alt} width="720" height="540" /><h3>{title}</h3><p>{text}</p></div>
+      ))}
+    </div>
     <figure class="main-shot"><img src={`${base}shots/today.png`} alt="Today screen with exception centre, arrivals, quay occupancy and wind forecast" width="1280" height="800" /><figcaption>The duty officer's morning. Screenshots are from the running application with synthetic data.</figcaption></figure>
     {features.map(([img, title, text], i) => (
       <section class={i % 2 ? "row flip" : "row"}>
@@ -51,7 +61,7 @@ const docs = [["invoice.pdf","Invoice"],["port-call-dossier.pdf","Port-call doss
       <p>Open <code>Project/PortFlow.4DProject</code> with 4D 21.3 LTS and create a data file when asked. The synthetic port is loaded into an empty file, then press <b>Guided tour</b>.</p>
     </section>
   </main>
-  <footer class="wrap">Built by an AI agent from a written brief. Weather: <a href="https://open-meteo.com/">Open-Meteo</a>. Exchange rates: <a href="https://frankfurter.dev/">Frankfurter</a>. All vessels, agents and the port itself are fictional.</footer>
+  <footer class="wrap">Built by an AI agent from a written brief. Weather: <a href="https://open-meteo.com/">Open-Meteo</a>. Exchange rates: <a href="https://frankfurter.dev/">Frankfurter</a>. All vessels, agents and the port itself are fictional. Illustrations generated with Google Gemini 3 Pro Image through OpenRouter.</footer>
 </Base>
 <style>
   header { background:var(--navy); color:#f2f5f7; padding:56px 0; }
@@ -62,6 +72,10 @@ const docs = [["invoice.pdf","Invoice"],["port-call-dossier.pdf","Port-call doss
   .cta a { display:inline-block; padding:10px 20px; border-radius:8px; text-decoration:none; margin-right:8px; font-weight:600; }
   .button { background:var(--amber); color:#1b1503; } .ghost { border:1px solid #56768c; color:#f2f5f7; }
   img { border-radius:10px; border:1px solid var(--line); }
+  .pillars { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin:48px 0; }
+  .pillars > div { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  .pillars img { width:100%; border:0; border-radius:0; }
+  .pillars h3 { margin:16px 18px 4px; font-size:1.35rem; } .pillars p { margin:0 18px 18px; color:var(--muted); font-size:.95rem; }
   .main-shot { margin:48px 0; } figcaption { color:var(--muted); font-size:.85rem; margin-top:8px; }
   .row { display:grid; grid-template-columns:1fr 1.7fr; gap:36px; align-items:center; margin:64px 0; }
   .flip > div { order:2; } .flip { grid-template-columns:1.7fr 1fr; }
@@ -72,5 +86,5 @@ const docs = [["invoice.pdf","Invoice"],["port-call-dossier.pdf","Port-call doss
   .facts dl div { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px; }
   dt { font-size:2.4rem; font-weight:700; color:var(--teal); } dd { margin:0; color:var(--muted); }
   footer { color:var(--muted); font-size:.85rem; padding:40px 24px; border-top:1px solid var(--line); }
-  @media (max-width:800px) { .hero, .row, .flip { grid-template-columns:1fr; } .flip > div { order:0; } }
+  @media (max-width:800px) { .pillars, .hero, .row, .flip { grid-template-columns:1fr; } .flip > div { order:0; } }
 </style>

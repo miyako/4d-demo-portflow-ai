@@ -12,9 +12,9 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
     <h2>Every ship in the right place.<br />Every euro traceable.</h2>
     <p>A small port runs on a quay plan, a stack of declarations and a spreadsheet of charges. PortFlow holds them as one record, from the first arrival notice to the paid invoice.</p>
     <div class="three">
-      <div><h3>Plan</h3><p>Conflict-checked berth bookings, equipment and crews, wind forecast beside the plan.</p></div>
-      <div><h3>Control</h3><p>Customs holds, cargo yard capacity and lifecycle gates that stop mistakes before they are saved.</p></div>
-      <div><h3>Bill</h3><p>Dues, berthage, services, demurrage and despatch, frozen on the invoice as issued.</p></div>
+      <div><img src={`${base}art/plan.jpg`} alt="Quay with moored ships and an empty berth" /><h3>Plan</h3><p>Conflict-checked berth bookings, equipment and crews, wind forecast beside the plan.</p></div>
+      <div><img src={`${base}art/control.jpg`} alt="Barrier and padlocked containers" /><h3>Control</h3><p>Customs holds, cargo yard capacity and lifecycle gates that stop mistakes before they are saved.</p></div>
+      <div><img src={`${base}art/bill.jpg`} alt="Sealed invoice with coins and a ship" /><h3>Bill</h3><p>Dues, berthage, services, demurrage and despatch, frozen on the invoice as issued.</p></div>
     </div>
   </article>
   <article class="sheet">
@@ -34,6 +34,8 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
   .three { display:grid; grid-template-columns:repeat(3,1fr); gap:6mm; margin-top:8mm; }
   .three div { border-top:4px solid #0f8b8d; padding-top:3mm; font-size:.92rem; }
   img { border:1px solid #d5dde2; border-radius:6px; }
+  .three img { width:100%; border:0; margin-bottom:3mm; }
+  .three h3 { margin-bottom:2mm; }
   .small { font-size:.75rem; color:#5f717d; }
   @media print { .screen { display:none; } .sheet { margin:0; break-after:page; height:296mm; min-height:0; overflow:hidden; } .sheet:last-of-type { break-after:auto; } }
   @page { size:A4; margin:0; }

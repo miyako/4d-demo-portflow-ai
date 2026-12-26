@@ -1,16 +1,8 @@
 ---
-// Original illustration: the berth plan seen as the harbour it describes.
-const boats = [ {x:120,y:250,w:230,c:"#0f8b8d"}, {x:390,y:250,w:150,c:"#f2b441"}, {x:230,y:338,w:300,c:"#c8553d"}, {x:600,y:338,w:170,c:"#6b5ca5"}, {x:140,y:426,w:190,c:"#4a78b5"} ];
+// Hero artwork, generated with google/gemini-3-pro-image through OpenRouter.
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 ---
-<svg viewBox="0 0 900 500" role="img" aria-label="Illustration of vessels alongside quays on a planning grid, with cranes and a lighthouse">
-  <rect width="900" height="500" rx="18" fill="#133852"/>
-  <circle cx="760" cy="82" r="34" fill="#f2e3b3"/><circle cx="746" cy="72" r="32" fill="#133852"/>
-  <g stroke="#2b5573" stroke-width="1" stroke-dasharray="3 7">{[180,320,460,600,740].map(x => <path d={`M${x} 190V480`} />)}</g>
-  <g fill="#f2b441">{[0,1,2].map(i => <g transform={`translate(${130+i*190} 60)`}><path d="M20 110V20h8v90z"/><path d="M0 20h120v7H0z"/><path d="M24 0l60 20h-9L24 5z"/><path d="M96 27h2v36h-2z"/><rect x="84" y="62" width="26" height="14" fill="#c8553d"/></g>)}</g>
-  <g transform="translate(800 118)"><path d="M0 80L8 0h22l8 80z" fill="#e8edf0"/><path d="M5 30h28l2 18H3z" fill="#c8553d"/><rect x="7" y="-14" width="24" height="14" fill="#f2b441"/></g>
-  <rect y="168" width="900" height="26" fill="#0a2030"/>
-  {[282,370,458].map(y => <rect x="60" y={y} width="780" height="12" rx="3" fill="#0a2030"/>)}
-  {boats.map(b => <g transform={`translate(${b.x} ${b.y})`}><path d={`M0 8h${b.w}l-16 24H14z`} fill={b.c}/><rect x={b.w-52} y="-12" width="26" height="20" rx="2" fill="#e8edf0"/>{Array.from({length: Math.floor((b.w-80)/28)}, (_,i) => <rect x={16+i*28} y={-2} width="24" height="10" fill={["#e8edf0","#f2b441","#8fa3b0"][i%3]}/>)}</g>)}
-  <rect x="560" y="246" width="200" height="38" rx="6" fill="none" stroke="#ff7b6e" stroke-width="3" stroke-dasharray="10 7"/>
-  <path d="M470 196V484" stroke="#ff7b6e" stroke-width="3"/>
-</svg>
+<img class="harbour" src={`${base}art/harbour.jpg`} width="1600" height="893" alt="Illustration of a small port at dusk: cargo ships alongside three quays, two cranes, stacked containers, a harbour office and a lighthouse" />
+<style>
+  .harbour { display:block; width:100%; height:auto; border:0; border-radius:14px; }
+</style>

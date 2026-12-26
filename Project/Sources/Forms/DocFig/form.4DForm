@@ -11,6 +11,7 @@
 	"windowSizingY": "fixed",
 	"rightMargin": 0,
 	"bottomMargin": 0,
+	"menuBar": "Menu Bar #1",
 	"pages": [
 		{
 			"objects": {}
@@ -32,7 +33,8 @@
 					"fill": "transparent",
 					"scrollbarVertical": "hidden",
 					"scrollbarHorizontal": "hidden",
-					"events": []
+					"events": [],
+					"multiline": "no"
 				}
 			}
 		}

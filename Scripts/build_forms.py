@@ -8,6 +8,8 @@ CLICK = ["onClick"]
 
 class Page(dict):
     def add(self, name, type_, x, y, w, h, **kw):
+        if type_ == "input":
+            kw.setdefault("multiline", "yes" if kw.get("wordwrap") == "normal" else "no")
         self[name] = dict(type=type_, left=x, top=y, width=w, height=h, **kw)
     def rect(self, name, x, y, w, h, **kw):
         kw.setdefault("borderRadius", 10)
@@ -33,9 +35,9 @@ class Page(dict):
                  scrollbarVertical="hidden", scrollbarHorizontal="hidden", events=list(events))
     def list(self, name, x, y, w, h, source, current, cols):
         self.add(name, "listbox", x, y, w, h, listboxType="collection", dataSource=source, currentItemSource=current,
-                 selectionMode="single", resizingMode="legacy", rowHeight="26px", scrollbarHorizontal="hidden",
+                 selectionMode="single", resizingMode="legacy", rowHeight="26px", scrollbarHorizontal="automatic",
                  borderStyle="none", showHeaders=True, events=["onSelectionChange", "onDoubleClick", "onClick"],
-                 columns=[dict(name=f"{name}_c{i}", dataSource=f"This.{key}", width=width, minWidth=20, truncateMode="withEllipsis",
+                 columns=[dict(name=f"{name}_c{i}", dataSource=f"This.{key}", width=width, minWidth=20, truncateMode="none",
                                enterable=False, verticalAlign="middle", header=dict(name=f"{name}_h{i}", text=title))
                           for i, (key, title, width) in enumerate(cols)])
 
@@ -44,7 +46,7 @@ def save(name, pages, width, height, **extra):
     d.mkdir(parents=True, exist_ok=True)
     form = {"$4d": {"version": "1", "kind": "form"}, "width": width, "height": height, "windowTitle": "PortFlow",
             "destination": "detailScreen", "windowSizingX": "fixed", "windowSizingY": "fixed",
-            "rightMargin": 0, "bottomMargin": 0, "pages": [{"objects": p} for p in pages]}
+            "rightMargin": 0, "bottomMargin": 0, "menuBar": "Menu Bar #1", "pages": [{"objects": p} for p in pages]}
     form.update(extra)
     (d / "form.4DForm").write_text(json.dumps(form, indent="\t", ensure_ascii=False) + "\n")
     if "method" in form:
@@ -83,10 +85,10 @@ for i, label in enumerate(["Vessels alongside", "Arrivals in 48 h", "Double book
     a.bound(f"tx_t{i+1}", x + 12, 104, 230, 40, f"Form.tile{i+1}", 28, True)
 a.rect("card_alerts", 216, 168, 660, 342)
 a.text("tx_halerts", 232, 180, 400, 20, "Exception centre — double-click to open the port call", 14, True)
-a.list("lb_alerts", 224, 208, 644, 294, "Form.alerts", "Form.alert", [("severity", "Type", 76), ("title", "What", 250), ("detail", "Detail", 300)])
+a.list("lb_alerts", 224, 208, 644, 294, "Form.alerts", "Form.alert", [("severity", "Type", 64), ("title", "What", 225), ("detail", "Detail", 340)])
 a.rect("card_arr", 888, 168, 376, 342)
 a.text("tx_harr", 904, 180, 340, 20, "Next arrivals", 14, True)
-a.list("lb_arrivals", 896, 208, 360, 294, "Form.arrivals", "Form.arrival", [("vessel", "Vessel", 150), ("eta", "ETA", 92), ("berth", "Berth", 110)])
+a.list("lb_arrivals", 896, 208, 360, 294, "Form.arrivals", "Form.arrival", [("vessel", "Vessel", 130), ("eta", "ETA", 100), ("berth", "Berth", 115)])
 a.rect("card_util", 216, 522, 520, 262)
 a.text("tx_hutil", 232, 534, 460, 20, "Quay occupancy, last 30 days (click a bar to explore)", 14, True)
 a.pic("pic_util", 232, 564, 490, 160, "Form.utilPic", CLICK)
@@ -187,7 +189,7 @@ f.field("in_country", 674, 152, 180, 20, "Form.country", placeholder="Country na
 f.button("btn_ports", 862, 148, 240, 28, "Fetch World Port Index")
 f.bound("ac_feed", 674, 182, 574, 36, "Form.feedMessage", 12, multiline="yes", wordwrap="normal")
 f.bound("mu_feedinfo", 674, 224, 574, 92, "Form.feedInfo", 11, multiline="yes", wordwrap="normal")
-f.list("lb_ports", 666, 322, 590, 454, "Form.ports", "Form.portItem", [("name", "Port", 220), ("locode", "LOCODE", 90), ("size", "Size", 70), ("nm", "Distance nm", 110), ("country", "Country", 90)])
+f.list("lb_ports", 666, 322, 590, 454, "Form.ports", "Form.portItem", [("name", "Port", 210), ("locode", "LOCODE", 90), ("size", "Size", 70), ("nm", "Distance nm", 110), ("country", "Country", 90)])
 
 save("Shell", [p0] + p, 1280, 800, method="method.4dm",
      events=["onLoad", "onUnload", "onClick", "onDoubleClick", "onSelectionChange", "onDataChange", "onCloseBox", "onTimer"])

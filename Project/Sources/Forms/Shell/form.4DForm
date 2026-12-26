@@ -11,6 +11,7 @@
 	"windowSizingY": "fixed",
 	"rightMargin": 0,
 	"bottomMargin": 0,
+	"menuBar": "Menu Bar #1",
 	"pages": [
 		{
 			"objects": {
@@ -54,7 +55,8 @@
 					"borderStyle": "none",
 					"hideFocusRing": true,
 					"fill": "transparent",
-					"scrollbarVertical": "hidden"
+					"scrollbarVertical": "hidden",
+					"multiline": "no"
 				},
 				"navbar_1": {
 					"type": "rectangle",
@@ -274,7 +276,8 @@
 					"fill": "transparent",
 					"scrollbarVertical": "hidden",
 					"wordwrap": "normal",
-					"fontWeight": "bold"
+					"fontWeight": "bold",
+					"multiline": "yes"
 				},
 				"smu_tourtext": {
 					"type": "input",
@@ -290,7 +293,8 @@
 					"hideFocusRing": true,
 					"fill": "transparent",
 					"scrollbarVertical": "hidden",
-					"wordwrap": "normal"
+					"wordwrap": "normal",
+					"multiline": "yes"
 				},
 				"btn_tourdo": {
 					"type": "button",
@@ -350,7 +354,8 @@
 					"hideFocusRing": true,
 					"fill": "transparent",
 					"scrollbarVertical": "hidden",
-					"fontWeight": "bold"
+					"fontWeight": "bold",
+					"multiline": "no"
 				},
 				"mu_crumb": {
 					"type": "input",
@@ -365,7 +370,8 @@
 					"borderStyle": "none",
 					"hideFocusRing": true,
 					"fill": "transparent",
-					"scrollbarVertical": "hidden"
+					"scrollbarVertical": "hidden",
+					"multiline": "no"
 				},
 				"in_global": {
 					"type": "input",
@@ -378,7 +384,8 @@
 					"placeholder": "Search vessels, B/L, invoices…",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"btn_global": {
 					"type": "button",
@@ -426,7 +433,8 @@
 					"hideFocusRing": true,
 					"fill": "transparent",
 					"scrollbarVertical": "hidden",
-					"fontWeight": "bold"
+					"fontWeight": "bold",
+					"multiline": "no"
 				},
 				"card_t2": {
 					"type": "rectangle",
@@ -459,7 +467,8 @@
 					"hideFocusRing": true,
 					"fill": "transparent",
 					"scrollbarVertical": "hidden",
-					"fontWeight": "bold"
+					"fontWeight": "bold",
+					"multiline": "no"
 				},
 				"card_t3": {
 					"type": "rectangle",
@@ -492,7 +501,8 @@
 					"hideFocusRing": true,
 					"fill": "transparent",
 					"scrollbarVertical": "hidden",
-					"fontWeight": "bold"
+					"fontWeight": "bold",
+					"multiline": "no"
 				},
 				"card_t4": {
 					"type": "rectangle",
@@ -525,7 +535,8 @@
 					"hideFocusRing": true,
 					"fill": "transparent",
 					"scrollbarVertical": "hidden",
-					"fontWeight": "bold"
+					"fontWeight": "bold",
+					"multiline": "no"
 				},
 				"card_alerts": {
 					"type": "rectangle",
@@ -557,7 +568,7 @@
 					"selectionMode": "single",
 					"resizingMode": "legacy",
 					"rowHeight": "26px",
-					"scrollbarHorizontal": "hidden",
+					"scrollbarHorizontal": "automatic",
 					"borderStyle": "none",
 					"showHeaders": true,
 					"events": [
@@ -569,9 +580,9 @@
 						{
 							"name": "lb_alerts_c0",
 							"dataSource": "This.severity",
-							"width": 76,
+							"width": 64,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -582,9 +593,9 @@
 						{
 							"name": "lb_alerts_c1",
 							"dataSource": "This.title",
-							"width": 250,
+							"width": 225,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -595,9 +606,9 @@
 						{
 							"name": "lb_alerts_c2",
 							"dataSource": "This.detail",
-							"width": 300,
+							"width": 340,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -637,7 +648,7 @@
 					"selectionMode": "single",
 					"resizingMode": "legacy",
 					"rowHeight": "26px",
-					"scrollbarHorizontal": "hidden",
+					"scrollbarHorizontal": "automatic",
 					"borderStyle": "none",
 					"showHeaders": true,
 					"events": [
@@ -649,9 +660,9 @@
 						{
 							"name": "lb_arrivals_c0",
 							"dataSource": "This.vessel",
-							"width": 150,
+							"width": 130,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -662,9 +673,9 @@
 						{
 							"name": "lb_arrivals_c1",
 							"dataSource": "This.eta",
-							"width": 92,
+							"width": 100,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -675,9 +686,9 @@
 						{
 							"name": "lb_arrivals_c2",
 							"dataSource": "This.berth",
-							"width": 110,
+							"width": 115,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -722,7 +733,8 @@
 					"scrollbarHorizontal": "hidden",
 					"events": [
 						"onClick"
-					]
+					],
+					"multiline": "no"
 				},
 				"btn_planpdf": {
 					"type": "button",
@@ -779,7 +791,8 @@
 					"fill": "transparent",
 					"scrollbarVertical": "hidden",
 					"scrollbarHorizontal": "hidden",
-					"events": []
+					"events": [],
+					"multiline": "no"
 				},
 				"mu_wxsrc": {
 					"type": "input",
@@ -794,7 +807,8 @@
 					"borderStyle": "none",
 					"hideFocusRing": true,
 					"fill": "transparent",
-					"scrollbarVertical": "hidden"
+					"scrollbarVertical": "hidden",
+					"multiline": "no"
 				}
 			}
 		},
@@ -847,7 +861,8 @@
 					"hideFocusRing": true,
 					"fill": "transparent",
 					"scrollbarVertical": "hidden",
-					"fontWeight": "bold"
+					"fontWeight": "bold",
+					"multiline": "no"
 				},
 				"btn_earlier": {
 					"type": "button",
@@ -907,7 +922,8 @@
 					"scrollbarHorizontal": "hidden",
 					"events": [
 						"onClick"
-					]
+					],
+					"multiline": "no"
 				},
 				"card_sel": {
 					"type": "rectangle",
@@ -931,7 +947,8 @@
 					"hideFocusRing": true,
 					"fill": "transparent",
 					"scrollbarVertical": "hidden",
-					"fontWeight": "bold"
+					"fontWeight": "bold",
+					"multiline": "no"
 				},
 				"tx_selinfo": {
 					"type": "input",
@@ -997,7 +1014,7 @@
 					"selectionMode": "single",
 					"resizingMode": "legacy",
 					"rowHeight": "26px",
-					"scrollbarHorizontal": "hidden",
+					"scrollbarHorizontal": "automatic",
 					"borderStyle": "none",
 					"showHeaders": true,
 					"events": [
@@ -1011,7 +1028,7 @@
 							"dataSource": "This.vessel",
 							"width": 140,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1024,7 +1041,7 @@
 							"dataSource": "This.eta",
 							"width": 110,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1037,7 +1054,7 @@
 							"dataSource": "This.loa",
 							"width": 60,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1087,7 +1104,7 @@
 					"selectionMode": "single",
 					"resizingMode": "legacy",
 					"rowHeight": "26px",
-					"scrollbarHorizontal": "hidden",
+					"scrollbarHorizontal": "automatic",
 					"borderStyle": "none",
 					"showHeaders": true,
 					"events": [
@@ -1101,7 +1118,7 @@
 							"dataSource": "This.vessel",
 							"width": 160,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1114,7 +1131,7 @@
 							"dataSource": "This.status",
 							"width": 88,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1127,7 +1144,7 @@
 							"dataSource": "This.eta",
 							"width": 110,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1159,7 +1176,8 @@
 					"hideFocusRing": true,
 					"fill": "transparent",
 					"scrollbarVertical": "hidden",
-					"fontWeight": "bold"
+					"fontWeight": "bold",
+					"multiline": "no"
 				},
 				"mu_dsub": {
 					"type": "input",
@@ -1174,7 +1192,8 @@
 					"borderStyle": "none",
 					"hideFocusRing": true,
 					"fill": "transparent",
-					"scrollbarVertical": "hidden"
+					"scrollbarVertical": "hidden",
+					"multiline": "no"
 				},
 				"pic_life": {
 					"type": "input",
@@ -1191,7 +1210,8 @@
 					"fill": "transparent",
 					"scrollbarVertical": "hidden",
 					"scrollbarHorizontal": "hidden",
-					"events": []
+					"events": [],
+					"multiline": "no"
 				},
 				"tx_facts": {
 					"type": "input",
@@ -1322,7 +1342,7 @@
 					"selectionMode": "single",
 					"resizingMode": "legacy",
 					"rowHeight": "26px",
-					"scrollbarHorizontal": "hidden",
+					"scrollbarHorizontal": "automatic",
 					"borderStyle": "none",
 					"showHeaders": true,
 					"events": [
@@ -1336,7 +1356,7 @@
 							"dataSource": "This.a",
 							"width": 290,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1349,7 +1369,7 @@
 							"dataSource": "This.b",
 							"width": 140,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1362,7 +1382,7 @@
 							"dataSource": "This.c",
 							"width": 110,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1375,7 +1395,7 @@
 							"dataSource": "This.d",
 							"width": 80,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1469,7 +1489,8 @@
 					"placeholder": "name, B/L, IMO, number",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"mu_fk": {
 					"type": "text",
@@ -1556,7 +1577,8 @@
 					"dataSourceTypeHint": "date",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"mu_ft": {
 					"type": "text",
@@ -1577,7 +1599,8 @@
 					"dataSourceTypeHint": "date",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"btn_run": {
 					"type": "button",
@@ -1680,7 +1703,8 @@
 					"borderStyle": "none",
 					"hideFocusRing": true,
 					"fill": "transparent",
-					"scrollbarVertical": "hidden"
+					"scrollbarVertical": "hidden",
+					"multiline": "no"
 				},
 				"lb_results": {
 					"type": "listbox",
@@ -1694,7 +1718,7 @@
 					"selectionMode": "single",
 					"resizingMode": "legacy",
 					"rowHeight": "26px",
-					"scrollbarHorizontal": "hidden",
+					"scrollbarHorizontal": "automatic",
 					"borderStyle": "none",
 					"showHeaders": true,
 					"events": [
@@ -1708,7 +1732,7 @@
 							"dataSource": "This.kind",
 							"width": 80,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1721,7 +1745,7 @@
 							"dataSource": "This.title",
 							"width": 340,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1734,7 +1758,7 @@
 							"dataSource": "This.detail",
 							"width": 370,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1747,7 +1771,7 @@
 							"dataSource": "This.status",
 							"width": 100,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1760,7 +1784,7 @@
 							"dataSource": "This.when",
 							"width": 140,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1800,7 +1824,8 @@
 					"borderStyle": "none",
 					"hideFocusRing": true,
 					"fill": "transparent",
-					"scrollbarVertical": "hidden"
+					"scrollbarVertical": "hidden",
+					"multiline": "no"
 				},
 				"lb_invoices": {
 					"type": "listbox",
@@ -1814,7 +1839,7 @@
 					"selectionMode": "single",
 					"resizingMode": "legacy",
 					"rowHeight": "26px",
-					"scrollbarHorizontal": "hidden",
+					"scrollbarHorizontal": "automatic",
 					"borderStyle": "none",
 					"showHeaders": true,
 					"events": [
@@ -1828,7 +1853,7 @@
 							"dataSource": "This.number",
 							"width": 108,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1841,7 +1866,7 @@
 							"dataSource": "This.billedTo",
 							"width": 170,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1854,7 +1879,7 @@
 							"dataSource": "This.vessel",
 							"width": 130,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1867,7 +1892,7 @@
 							"dataSource": "This.total",
 							"width": 130,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1880,7 +1905,7 @@
 							"dataSource": "This.status",
 							"width": 66,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1912,7 +1937,8 @@
 					"hideFocusRing": true,
 					"fill": "transparent",
 					"scrollbarVertical": "hidden",
-					"fontWeight": "bold"
+					"fontWeight": "bold",
+					"multiline": "no"
 				},
 				"mu_invmeta": {
 					"type": "input",
@@ -1943,7 +1969,7 @@
 					"selectionMode": "single",
 					"resizingMode": "legacy",
 					"rowHeight": "26px",
-					"scrollbarHorizontal": "hidden",
+					"scrollbarHorizontal": "automatic",
 					"borderStyle": "none",
 					"showHeaders": true,
 					"events": [
@@ -1957,7 +1983,7 @@
 							"dataSource": "This.label",
 							"width": 270,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1970,7 +1996,7 @@
 							"dataSource": "This.amount",
 							"width": 114,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -1995,7 +2021,8 @@
 					"fill": "transparent",
 					"scrollbarVertical": "hidden",
 					"textAlign": "right",
-					"fontWeight": "bold"
+					"fontWeight": "bold",
+					"multiline": "no"
 				},
 				"btn_preview": {
 					"type": "button",
@@ -2104,7 +2131,7 @@
 					"selectionMode": "single",
 					"resizingMode": "legacy",
 					"rowHeight": "26px",
-					"scrollbarHorizontal": "hidden",
+					"scrollbarHorizontal": "automatic",
 					"borderStyle": "none",
 					"showHeaders": true,
 					"events": [
@@ -2118,7 +2145,7 @@
 							"dataSource": "This.vessel",
 							"width": 260,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -2131,7 +2158,7 @@
 							"dataSource": "This.status",
 							"width": 140,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -2144,7 +2171,7 @@
 							"dataSource": "This.allowed",
 							"width": 130,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -2157,7 +2184,7 @@
 							"dataSource": "This.used",
 							"width": 130,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -2170,7 +2197,7 @@
 							"dataSource": "This.amount",
 							"width": 340,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -2379,7 +2406,8 @@
 					"dataSourceTypeHint": "text",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"mu_la": {
 					"type": "text",
@@ -2400,7 +2428,8 @@
 					"dataSourceTypeHint": "number",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"mu_lo": {
 					"type": "text",
@@ -2421,7 +2450,8 @@
 					"dataSourceTypeHint": "number",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"tx_hdemo": {
 					"type": "text",
@@ -2504,7 +2534,8 @@
 					"placeholder": "Country name",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"btn_ports": {
 					"type": "button",
@@ -2563,7 +2594,7 @@
 					"selectionMode": "single",
 					"resizingMode": "legacy",
 					"rowHeight": "26px",
-					"scrollbarHorizontal": "hidden",
+					"scrollbarHorizontal": "automatic",
 					"borderStyle": "none",
 					"showHeaders": true,
 					"events": [
@@ -2575,9 +2606,9 @@
 						{
 							"name": "lb_ports_c0",
 							"dataSource": "This.name",
-							"width": 220,
+							"width": 210,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -2590,7 +2621,7 @@
 							"dataSource": "This.locode",
 							"width": 90,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -2603,7 +2634,7 @@
 							"dataSource": "This.size",
 							"width": 70,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -2616,7 +2647,7 @@
 							"dataSource": "This.nm",
 							"width": 110,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {
@@ -2629,7 +2660,7 @@
 							"dataSource": "This.country",
 							"width": 90,
 							"minWidth": 20,
-							"truncateMode": "withEllipsis",
+							"truncateMode": "none",
 							"enterable": false,
 							"verticalAlign": "middle",
 							"header": {

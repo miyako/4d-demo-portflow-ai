@@ -11,6 +11,7 @@
 	"windowSizingY": "fixed",
 	"rightMargin": 0,
 	"bottomMargin": 0,
+	"menuBar": "Menu Bar #1",
 	"pages": [
 		{
 			"objects": {}
@@ -41,7 +42,8 @@
 					"stroke": "#17252E",
 					"scrollbarVertical": "hidden",
 					"scrollbarHorizontal": "hidden",
-					"fontWeight": "bold"
+					"fontWeight": "bold",
+					"multiline": "no"
 				},
 				"pageno": {
 					"type": "input",
@@ -57,7 +59,8 @@
 					"stroke": "#17252E",
 					"scrollbarVertical": "hidden",
 					"scrollbarHorizontal": "hidden",
-					"textAlign": "right"
+					"textAlign": "right",
+					"multiline": "no"
 				},
 				"title": {
 					"type": "input",
@@ -73,7 +76,8 @@
 					"stroke": "#17252E",
 					"scrollbarVertical": "hidden",
 					"scrollbarHorizontal": "hidden",
-					"fontWeight": "bold"
+					"fontWeight": "bold",
+					"multiline": "no"
 				},
 				"number": {
 					"type": "input",
@@ -90,7 +94,8 @@
 					"scrollbarVertical": "hidden",
 					"scrollbarHorizontal": "hidden",
 					"fontWeight": "bold",
-					"textAlign": "right"
+					"textAlign": "right",
+					"multiline": "no"
 				},
 				"sub": {
 					"type": "input",
@@ -105,7 +110,8 @@
 					"fill": "transparent",
 					"stroke": "#17252E",
 					"scrollbarVertical": "hidden",
-					"scrollbarHorizontal": "hidden"
+					"scrollbarHorizontal": "hidden",
+					"multiline": "no"
 				},
 				"left": {
 					"type": "input",

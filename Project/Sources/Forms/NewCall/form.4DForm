@@ -11,6 +11,7 @@
 	"windowSizingY": "fixed",
 	"rightMargin": 0,
 	"bottomMargin": 0,
+	"menuBar": "Menu Bar #1",
 	"pages": [
 		{
 			"objects": {}
@@ -95,7 +96,8 @@
 					"dataSourceTypeHint": "date",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"in_time": {
 					"type": "input",
@@ -107,7 +109,8 @@
 					"dataSourceTypeHint": "text",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"in_stay": {
 					"type": "input",
@@ -119,7 +122,8 @@
 					"dataSourceTypeHint": "number",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"in_origin": {
 					"type": "input",
@@ -131,7 +135,8 @@
 					"dataSourceTypeHint": "text",
 					"events": [
 						"onDataChange"
-					]
+					],
+					"multiline": "no"
 				},
 				"btn_ok": {
 					"type": "button",

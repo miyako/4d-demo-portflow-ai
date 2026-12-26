@@ -11,6 +11,7 @@
 	"windowSizingY": "fixed",
 	"rightMargin": 0,
 	"bottomMargin": 0,
+	"menuBar": "Menu Bar #1",
 	"pages": [
 		{
 			"objects": {}
@@ -49,7 +50,8 @@
 					"fill": "transparent",
 					"stroke": "#17252E",
 					"scrollbarVertical": "hidden",
-					"scrollbarHorizontal": "hidden"
+					"scrollbarHorizontal": "hidden",
+					"multiline": "no"
 				},
 				"c2": {
 					"type": "input",
@@ -64,7 +66,8 @@
 					"fill": "transparent",
 					"stroke": "#17252E",
 					"scrollbarVertical": "hidden",
-					"scrollbarHorizontal": "hidden"
+					"scrollbarHorizontal": "hidden",
+					"multiline": "no"
 				},
 				"c3": {
 					"type": "input",
@@ -79,7 +82,8 @@
 					"fill": "transparent",
 					"stroke": "#17252E",
 					"scrollbarVertical": "hidden",
-					"scrollbarHorizontal": "hidden"
+					"scrollbarHorizontal": "hidden",
+					"multiline": "no"
 				},
 				"c4": {
 					"type": "input",
@@ -94,7 +98,8 @@
 					"fill": "transparent",
 					"stroke": "#17252E",
 					"scrollbarVertical": "hidden",
-					"scrollbarHorizontal": "hidden"
+					"scrollbarHorizontal": "hidden",
+					"multiline": "no"
 				},
 				"c5": {
 					"type": "input",
@@ -110,7 +115,8 @@
 					"stroke": "#17252E",
 					"scrollbarVertical": "hidden",
 					"scrollbarHorizontal": "hidden",
-					"textAlign": "right"
+					"textAlign": "right",
+					"multiline": "no"
 				}
 			}
 		}

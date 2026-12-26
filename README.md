@@ -40,9 +40,33 @@ Compiles, runs the acceptance tests on a new data file, then reopens it. Set `TO
 | Whole-project compile | compiler | 0 errors, 0 warnings | [compile.json](Evidence/compile.json) |
 | Acceptance tests, fresh data | automated, headless | 71/71 | [test-results.json](Evidence/test-results.json) |
 | Reopen the same data | automated, headless | 4/4 | [reopen-results.json](Evidence/reopen-results.json) |
+| Form JSON against the 4D form schema | static | 7/7 | `4dform` skill |
+| Object methods, documented rules, layout audit | static | pass; one advisory on the new-call dialog's default button | `4dform` skill scripts |
+| Language server diagnostics, every `.4dm` | static | pass | `4dlsp` skill |
+| `FORM LOAD` of every form | headless runtime | 7/7 | [forms.json](Evidence/forms.json) |
+| Catalog against `base.dtd` | static | pass | `4dcatalog` skill |
 | Screens and PDFs | real runtime, driven by code | 9 screenshots, 4 PDFs | [screenshots](docs/screenshots) |
 | Normal launch | real runtime | `PortFlow` window opens from `On Startup` | observed, not recorded |
 | Mouse and keyboard GUI testing | — | **not performed** | |
+
+## 4D skills used
+From [miyako/skills](https://github.com/miyako/skills), `4d-skills` at commit `d58e1e6`. They were read as reference files rather than loaded as agent skills.
+
+| Skill | Used for |
+|---|---|
+| `AGENTS.md` | routing between skills |
+| `4dproject` | project layout, menus |
+| `4dcatalog` | catalog XML, indexes, validation |
+| `4dorda` | queries, saving, locking |
+| `4dform` | forms, printing, list boxes, validation scripts and schema |
+| `4dstartup` | opening the window |
+| `4dlang` | language pitfalls (partly read) |
+| `4dlsp` | code diagnostics |
+| `4dcli` | tool4d options (searched, not read in full) |
+
+`create-new-application-from-brief` was not used; the work followed [INSTRUCTIONS.md](INSTRUCTIONS.md). The first release skipped the `4dform` validation gate and truncated list columns with an ellipsis; both were corrected afterwards.
+
+The object-method check, the form audit and the schema check can be rerun from a clone of that repository. The validator binaries (`boon`, `tool4d-lsp-stdio`, `xmllint`) were borrowed from another local project and are not included here.
 
 ## Documentation
 [Domain model and schema](docs/DOMAIN.md) · [Architecture](docs/ARCHITECTURE.md) · [Design rationale](docs/DESIGN.md) · [External APIs](docs/API.md) · [User guide and walkthrough](docs/USER_GUIDE.md) · [Limitations](docs/LIMITATIONS.md)
@@ -52,17 +76,17 @@ The main ones: no hand-driven GUI testing; the World Port Index returned HTTP 50
 
 ## Tokens and work time
 <!-- metrics -->
-Model: Claude Sonnet 5.6 in Claude Code, one session, no subagents. Measured from the session transcript at 2026-12-26 18:16 JST.
+Model: Claude Sonnet 5.6 in Claude Code, one session, no subagents. Measured from the session transcript at 2026-12-26 19:09 JST.
 
-| Tokens | Assignment (from 17:52 JST) | Whole session (from 17:47) |
-|---|---:|---:|
-| Input, uncached | 106 | 122 |
-| Input, written to cache | 275,227 | 305,685 |
-| Input, read from cache | 13,335,879 | 13,772,259 |
-| Output | 143,073 | 146,819 |
-| **Total** | **13,754,285** | **14,224,885** |
+| Tokens | Whole session |
+|---|---:|
+| Input, uncached | 162 |
+| Input, written to cache | 418,582 |
+| Input, read from cache | 17,370,690 |
+| Output | 162,123 |
+| **Total** | **17,951,557** |
 
-**Work time:** 24 minutes of elapsed time for the assignment (includes tool runs). The whole session also set up OpenRouter before the assignment.
+**Work time:** about 30 minutes of agent turns, including tool runs and excluding waits for the next instruction. The session covers the OpenRouter setup, the assignment and the follow-up form fixes.
 
 Requests made after the measurement, such as the final report, are not included.
 <!-- /metrics -->

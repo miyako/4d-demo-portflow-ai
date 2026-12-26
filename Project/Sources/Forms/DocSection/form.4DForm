@@ -1,0 +1,55 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"width": 555,
+	"height": 26,
+	"windowTitle": "PortFlow",
+	"destination": "detailScreen",
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"c1": {
+					"type": "input",
+					"left": 0,
+					"top": 8,
+					"width": 555,
+					"height": 16,
+					"dataSource": "Form.c1",
+					"fontSize": 11,
+					"enterable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"stroke": "#17252E",
+					"scrollbarVertical": "hidden",
+					"scrollbarHorizontal": "hidden",
+					"fontWeight": "bold"
+				},
+				"rule": {
+					"type": "line",
+					"left": 0,
+					"top": 24,
+					"width": 555,
+					"height": 0,
+					"stroke": "#0F8B8D",
+					"strokeWidth": 1
+				}
+			}
+		}
+	],
+	"markerHeader": 0,
+	"markerBody": 26,
+	"markerBreak": 26,
+	"markerFooter": 26,
+	"events": [
+		"onPrintingDetail"
+	]
+}

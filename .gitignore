@@ -1,0 +1,14 @@
+[dD][aA][tT][aA]/
+Logs/
+DerivedData/
+Libraries/
+userPreferences.*/
+.DS_Store
+/Components/
+Resources/*.lproj/syntax*.json
+/tools/
+site/node_modules/
+site/dist/
+site/.astro/
+site/public/shots/
+site/public/samples/

@@ -1,0 +1,72 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"width": 555,
+	"height": 34,
+	"windowTitle": "PortFlow",
+	"destination": "detailScreen",
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"rule": {
+					"type": "line",
+					"left": 0,
+					"top": 4,
+					"width": 555,
+					"height": 0,
+					"stroke": "#B8C2C9",
+					"strokeWidth": 1
+				},
+				"footer": {
+					"type": "input",
+					"left": 0,
+					"top": 8,
+					"width": 420,
+					"height": 24,
+					"dataSource": "Form.footer",
+					"fontSize": 8,
+					"enterable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"stroke": "#17252E",
+					"scrollbarVertical": "hidden",
+					"scrollbarHorizontal": "hidden",
+					"multiline": "yes",
+					"wordwrap": "normal"
+				},
+				"port": {
+					"type": "input",
+					"left": 425,
+					"top": 8,
+					"width": 130,
+					"height": 12,
+					"dataSource": "Form.port",
+					"fontSize": 8,
+					"enterable": false,
+					"borderStyle": "none",
+					"fill": "transparent",
+					"stroke": "#17252E",
+					"scrollbarVertical": "hidden",
+					"scrollbarHorizontal": "hidden",
+					"textAlign": "right"
+				}
+			}
+		}
+	],
+	"markerHeader": 0,
+	"markerBody": 34,
+	"markerBreak": 34,
+	"markerFooter": 34,
+	"events": [
+		"onPrintingDetail"
+	]
+}

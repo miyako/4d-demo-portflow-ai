@@ -1,0 +1,371 @@
+{
+	"results": [
+		{
+			"name": "seed: transaction succeeds",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "data: substantial dataset",
+			"passed": true,
+			"detail": "{\"calls\":355,\"vessels\":20,\"cargo\":1023,\"invoices\":319,\"events\":1570}"
+		},
+		{
+			"name": "data: no double bookings",
+			"passed": true,
+			"detail": "0"
+		},
+		{
+			"name": "data: every call has vessel, agent and tariff",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "data: yards within capacity",
+			"passed": true,
+			"detail": "0"
+		},
+		{
+			"name": "data: seed is idempotent",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "calc: demurrage 5 h over at 300 = 1500",
+			"passed": true,
+			"detail": "1500"
+		},
+		{
+			"name": "calc: despatch 3.5 h saved at 100 = -350",
+			"passed": true,
+			"detail": "-350"
+		},
+		{
+			"name": "calc: exact laytime costs nothing",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "calc: net, tax, total",
+			"passed": true,
+			"detail": "{\"net\":250.35,\"tax\":62.59,\"total\":312.94}"
+		},
+		{
+			"name": "calc: clock round-trip",
+			"passed": true,
+			"detail": "26 Dec 08:00"
+		},
+		{
+			"name": "calc: tariff version follows date",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "berth: conflicting reservation refused",
+			"passed": true,
+			"detail": "Conflicts with Eider Sound (27 Dec 18:00 – 28 Dec 07:00).\nConflicts with Havsula (28 Dec 12:00 – 29 Dec 07:00)."
+		},
+		{
+			"name": "berth: refusal leaves nothing behind",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "berth: physically unsuitable quay refused",
+			"passed": true,
+			"detail": "Tanker Jetty: quay 130 m is too short for LOA 158 m plus margin.\nTanker Jetty: depth 8.4 m gives no keel clearance for draft 8.6 m.\nTanker Jetty: beam limit 21 m exceeded.\nTanker Jetty is not equipped for Container vessels.\nConflicts with Marigold Fisher (27 Dec 12:00 – 28 Dec 18:00)."
+		},
+		{
+			"name": "state: cannot schedule without a berth",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "state: cannot skip to Departed",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "berth: planner suggests a free slot",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "berth: suggested slot books",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "berth: repeating a booking is idempotent",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "state: Scheduled",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "state: Arrived",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "state: berthing blocked until arrival is cleared",
+			"passed": true,
+			"detail": "Arrival declaration not released by customs."
+		},
+		{
+			"name": "customs: a hold needs a reason",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "customs: release",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "customs: released cannot be re-decided",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "state: berthing outside the booking refused",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "state: Berthed",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "state: Working",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "cargo: uncleared cargo cannot be allocated",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "cargo: over-capacity refused",
+			"passed": true,
+			"detail": "Not enough space: 5200 t free, 99999 t needed."
+		},
+		{
+			"name": "cargo: allocation succeeds",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "cargo: second allocation refused",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "cargo: dangerous goods need the hazardous compound",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "state: cannot complete with unhandled cargo",
+			"passed": true,
+			"detail": "1 cargo line(s) not yet handled."
+		},
+		{
+			"name": "cargo: handle the line",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "resource: book a gang",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "resource: overlapping booking refused",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "service: order",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "service: complete once only",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "state: Completed",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "billing: no invoice before departure",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "state: Departed",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "calc: 5 h demurrage at tariff v2",
+			"passed": true,
+			"detail": "1725"
+		},
+		{
+			"name": "billing: unknown currency refused",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "billing: issue is idempotent",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "document: invoice lines add up to net",
+			"passed": true,
+			"detail": "55204.39 / 55204.39"
+		},
+		{
+			"name": "document: total = net + tax",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "document: every invoice line is quantity × unit price",
+			"passed": true,
+			"detail": "0"
+		},
+		{
+			"name": "history: departed call still names its berth",
+			"passed": true,
+			"detail": "North Quay 1"
+		},
+		{
+			"name": "document: demurrage line present",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "history: a later rate change leaves the invoice alone",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "billing: void needs a reason",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "billing: void then reissue as version 2",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "billing: replacement cites the voided number",
+			"passed": true,
+			"detail": "INV-2027-0320"
+		},
+		{
+			"name": "billing: paid once only",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "transaction: failure rolls every write back",
+			"passed": true,
+			"detail": "Deliberate failure after two writes"
+		},
+		{
+			"name": "search: finds by vessel name",
+			"passed": true,
+			"detail": "6"
+		},
+		{
+			"name": "search: status filter matches the table",
+			"passed": true,
+			"detail": "246"
+		},
+		{
+			"name": "search: combined date and berth filters",
+			"passed": true,
+			"detail": "2"
+		},
+		{
+			"name": "search: injection text is just text",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "export: CSV neutralises formulas",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "api: Open-Meteo response parsed",
+			"passed": true,
+			"detail": "24"
+		},
+		{
+			"name": "api: Frankfurter response parsed",
+			"passed": true,
+			"detail": "[{\"quote\":\"DKK\",\"rate\":7.4748,\"rateDate\":\"2026-12-24\"}]"
+		},
+		{
+			"name": "api: port index parser drops invalid rows (hand-written fixture)",
+			"passed": true,
+			"detail": "[{\"portNumber\":23100,\"name\":\"Stavanger\",\"country\":\"Norway\",\"locode\":\"NOSVG\",\"lat\":58.9667,\"lon\":5.7333,\"harborSize\":\"M\"}]"
+		},
+		{
+			"name": "api: malformed responses yield nothing",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "document: printed total equals stored total",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "document: dossier paginates",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "document: table headings repeat on later pages",
+			"passed": true,
+			"detail": "3"
+		},
+		{
+			"name": "insights: exceptions include a customs hold",
+			"passed": true,
+			"detail": ""
+		},
+		{
+			"name": "svg: planner renders",
+			"passed": true,
+			"detail": ""
+		}
+	],
+	"failed": 0,
+	"startedAt": "2026-12-26T09:14:56.297Z",
+	"dataset": {
+		"calls": 355,
+		"vessels": 20,
+		"cargo": 1023,
+		"invoices": 319,
+		"events": 1570
+	},
+	"total": 71,
+	"passed": 71,
+	"version": "2103"
+}

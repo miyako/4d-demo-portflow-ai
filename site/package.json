@@ -1,0 +1,11 @@
+{
+  "name": "portflow-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assets": "node scripts/assets.mjs",
+    "dev": "npm run assets && astro dev",
+    "build": "npm run assets && astro build"
+  },
+  "dependencies": { "astro": "^7.5.3" }
+}

@@ -1,0 +1,5 @@
+{"note":"HAND-WRITTEN parser fixture modelled on the NGA WPI field names; not a server response (the service returned HTTP 503 when this project was built).",
+ "ports":[
+ {"portNumber":23100,"portName":"Stavanger","countryName":"Norway","unloCode":"NO SVG","ycoord":58.9667,"xcoord":5.7333,"harborSize":"M"},
+ {"portNumber":0,"portName":"","countryName":"Nowhere","ycoord":999,"xcoord":0}
+ ]}

@@ -1,0 +1,41 @@
+---
+import Base from "../layouts/Base.astro";
+import Harbour from "../components/Harbour.astro";
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+---
+<Base title="PortFlow brochure" description="Two-page PortFlow brochure.">
+  <p class="screen"><a href={base}>← Back</a> · <a href={`${base}PortFlow-brochure.pdf`}>Download PDF</a></p>
+  <article class="sheet">
+    <p class="eyebrow">Port operations, native 4D</p>
+    <h1>PortFlow</h1>
+    <Harbour />
+    <h2>Every ship in the right place.<br />Every euro traceable.</h2>
+    <p>A small port runs on a quay plan, a stack of declarations and a spreadsheet of charges. PortFlow holds them as one record, from the first arrival notice to the paid invoice.</p>
+    <div class="three">
+      <div><h3>Plan</h3><p>Conflict-checked berth bookings, equipment and crews, wind forecast beside the plan.</p></div>
+      <div><h3>Control</h3><p>Customs holds, cargo yard capacity and lifecycle gates that stop mistakes before they are saved.</p></div>
+      <div><h3>Bill</h3><p>Dues, berthage, services, demurrage and despatch, frozen on the invoice as issued.</p></div>
+    </div>
+  </article>
+  <article class="sheet">
+    <h2>The morning view</h2>
+    <img src={`${base}shots/today.png`} alt="Today screen" />
+    <h2>The berth plan</h2>
+    <img src={`${base}shots/planner-collision.png`} alt="Berth planner showing a refused booking" />
+    <p class="small">Screens of the running application with synthetic data. Requires 4D 21.3 LTS. github.com/miyako/4d-demo-portflow-ai</p>
+  </article>
+</Base>
+<style>
+  .screen { text-align:center; }
+  .sheet { width:210mm; max-width:100%; min-height:297mm; margin:16px auto; padding:14mm; background:#fff; color:#17252e; }
+  .eyebrow { color:#0f8b8d; text-transform:uppercase; letter-spacing:.14em; font-size:.75rem; margin:0; }
+  h1 { font-size:4rem; margin:0 0 6mm; color:#0e2a3b; }
+  h2 { margin:8mm 0 4mm; font-size:1.7rem; }
+  .three { display:grid; grid-template-columns:repeat(3,1fr); gap:6mm; margin-top:8mm; }
+  .three div { border-top:4px solid #0f8b8d; padding-top:3mm; font-size:.92rem; }
+  img { border:1px solid #d5dde2; border-radius:6px; }
+  .small { font-size:.75rem; color:#5f717d; }
+  @media print { .screen { display:none; } .sheet { margin:0; break-after:page; height:296mm; min-height:0; overflow:hidden; } .sheet:last-of-type { break-after:auto; } }
+  @page { size:A4; margin:0; }
+  @media print { :global(body) { background:#fff; -webkit-print-color-adjust:exact; print-color-adjust:exact; } }
+</style>

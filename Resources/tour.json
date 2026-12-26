@@ -1,0 +1,42 @@
+[
+ {
+  "page": 1,
+  "title": "1 of 8 · The duty officer's morning",
+  "text": "The exception centre lists customs holds, unberthed arrivals, laytime overruns and overdue invoices, all computed from records. PC-DEMO1, the Calder Meridian, still has no berth. Do it for me: select it on the planner."
+ },
+ {
+  "page": 2,
+  "title": "2 of 8 · A collision",
+  "text": "The dashed outline is the time the ship asked for. Red means the quay is taken. Do it for me: try to book exactly that slot on North Quay 1 and read why it is refused. Nothing is written."
+ },
+ {
+  "page": 2,
+  "title": "3 of 8 · A safe slot",
+  "text": "The planner searches every quay for length, depth, beam, equipment and turnover gap. Do it for me: book the earliest slot. The call becomes Scheduled and the event is logged."
+ },
+ {
+  "page": 3,
+  "title": "4 of 8 · Gates on the lifecycle",
+  "text": "Do it for me: record the arrival (at the booked time), then try to berth. It is blocked until customs releases the arrival declaration."
+ },
+ {
+  "page": 3,
+  "title": "5 of 8 · Clear and berth",
+  "text": "Do it for me: release the declaration and berth the ship. Then look at the History tab."
+ },
+ {
+  "page": 5,
+  "title": "6 of 8 · Money with memory",
+  "text": "Invoices keep their own lines and exchange rate. Void and reissue leaves both versions on file. Use Preview or PDF on any invoice."
+ },
+ {
+  "page": 4,
+  "title": "7 of 8 · Find anything",
+  "text": "Do it for me: search held customs documents. Save it, export it, or double-click through to the call."
+ },
+ {
+  "page": 6,
+  "title": "8 of 8 · Make it yours",
+  "text": "Switch appearance, theme, accent and density. Refresh the forecast or exchange rates. Printed documents keep their own styling."
+ }
+]

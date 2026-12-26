@@ -1,0 +1,18 @@
+{
+	"invoice": {
+		"success": true,
+		"pages": 1
+	},
+	"dossier": {
+		"success": true,
+		"pages": 1
+	},
+	"berthPlan": {
+		"success": true,
+		"pages": 2
+	},
+	"statement": {
+		"success": true,
+		"pages": 1
+	}
+}

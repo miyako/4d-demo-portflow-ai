@@ -1,0 +1,15 @@
+{
+	"ranAt": "2026-12-26T09:12:16.521Z",
+	"forecast": {
+		"count": 120,
+		"success": true
+	},
+	"rates": {
+		"count": 5,
+		"success": true
+	},
+	"ports": {
+		"success": false,
+		"message": "HTTP 503 from https://msi.nga.mil/api/publications/world-port-index"
+	}
+}

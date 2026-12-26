@@ -1,0 +1,76 @@
+---
+import Base from "../layouts/Base.astro";
+import Harbour from "../components/Harbour.astro";
+const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
+const repo = "https://github.com/miyako/4d-demo-portflow-ai";
+const features = [
+  ["planner-collision.png", "A berth planner that refuses to double-book", "Length, depth, beam, equipment and turnover gap are checked while the quay record is locked. The dashed outline shows the time a ship asked for; red means it is taken."],
+  ["port-call.png", "A port call with gates, not just a status field", "Expected to Departed, each step with preconditions: no berthing before customs releases the arrival, no completion with unhandled cargo, no departure with a held document."],
+  ["billing.png", "Invoices that remember what they said", "Port dues, berthage, services and demurrage or despatch, in five currencies. Lines and exchange rate are stored at issue; corrections void and replace."],
+  ["search.png", "Search the whole operation", "Port calls, cargo, customs and invoices with combined filters, saved searches and CSV export. Results open the record behind them."],
+  ["planner-dark.png", "Yours, day or night", "System, light or dark appearance, three themes, accent colours and list density. Printed documents keep their own styling."],
+];
+const docs = [["invoice.pdf","Invoice"],["port-call-dossier.pdf","Port-call dossier"],["berth-plan.pdf","Berth plan"],["agent-statement.pdf","Agent statement"]];
+---
+<Base title="PortFlow · port operations in native 4D" description="Berth planning, port calls, cargo, customs and billing for a small independent port. A native 4D desktop application.">
+  <header>
+    <div class="wrap hero">
+      <div>
+        <p class="eyebrow">Native 4D desktop application</p>
+        <h1>PortFlow</h1>
+        <p class="lead">One place for a small port's berths, vessels, cargo, customs and invoices. Every ship in the right place, every euro traceable to an event.</p>
+        <p class="cta"><a class="button" href={repo}>Get the project</a> <a class="ghost" href={`${base}brochure/`}>Brochure</a></p>
+      </div>
+      <Harbour />
+    </div>
+  </header>
+  <main class="wrap">
+    <figure class="main-shot"><img src={`${base}shots/today.png`} alt="Today screen with exception centre, arrivals, quay occupancy and wind forecast" width="1280" height="800" /><figcaption>The duty officer's morning. Screenshots are from the running application with synthetic data.</figcaption></figure>
+    {features.map(([img, title, text], i) => (
+      <section class={i % 2 ? "row flip" : "row"}>
+        <div><h2>{title}</h2><p>{text}</p></div>
+        <a href={`${base}shots/${img}`}><img src={`${base}shots/${img}`} alt={title} loading="lazy" width="1280" height="800" /></a>
+      </section>
+    ))}
+    <section>
+      <h2>Documents from the records</h2>
+      <p>Printed with 4D print forms. These are the files the application produced.</p>
+      <ul class="docs">{docs.map(([file, name]) => <li><a href={`${base}samples/${file}`}>{name}<span>PDF</span></a></li>)}</ul>
+    </section>
+    <section class="facts">
+      <h2>What was checked</h2>
+      <dl>
+        <div><dt>0</dt><dd>compiler errors and warnings</dd></div>
+        <div><dt>71/71</dt><dd>acceptance checks on a fresh data file</dd></div>
+        <div><dt>4/4</dt><dd>checks after reopening it</dd></div>
+      </dl>
+      <p>The screens were driven by code, not by a person clicking; dialogs and drag gestures were not exercised. <a href={`${repo}#limitations`}>Read the limitations</a>.</p>
+    </section>
+    <section>
+      <h2>Run it</h2>
+      <p>Open <code>Project/PortFlow.4DProject</code> with 4D 21.3 LTS and create a data file when asked. The synthetic port is loaded into an empty file, then press <b>Guided tour</b>.</p>
+    </section>
+  </main>
+  <footer class="wrap">Built by an AI agent from a written brief. Weather: <a href="https://open-meteo.com/">Open-Meteo</a>. Exchange rates: <a href="https://frankfurter.dev/">Frankfurter</a>. All vessels, agents and the port itself are fictional.</footer>
+</Base>
+<style>
+  header { background:var(--navy); color:#f2f5f7; padding:56px 0; }
+  .hero { display:grid; grid-template-columns:1fr 1.25fr; gap:40px; align-items:center; }
+  .eyebrow { color:var(--amber); text-transform:uppercase; letter-spacing:.14em; font-size:.78rem; margin:0; }
+  h1 { font-size:clamp(3rem, 8vw, 5.2rem); margin:.1em 0 .25em; }
+  .lead { font-size:1.2rem; color:#c5d3dd; }
+  .cta a { display:inline-block; padding:10px 20px; border-radius:8px; text-decoration:none; margin-right:8px; font-weight:600; }
+  .button { background:var(--amber); color:#1b1503; } .ghost { border:1px solid #56768c; color:#f2f5f7; }
+  img { border-radius:10px; border:1px solid var(--line); }
+  .main-shot { margin:48px 0; } figcaption { color:var(--muted); font-size:.85rem; margin-top:8px; }
+  .row { display:grid; grid-template-columns:1fr 1.7fr; gap:36px; align-items:center; margin:64px 0; }
+  .flip > div { order:2; } .flip { grid-template-columns:1.7fr 1fr; }
+  .docs { list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; }
+  .docs a { display:flex; justify-content:space-between; background:var(--card); border:1px solid var(--line); border-top:4px solid var(--teal); border-radius:8px; padding:18px; text-decoration:none; font-weight:600; }
+  .docs span { color:var(--muted); font-size:.8rem; }
+  .facts dl { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; }
+  .facts dl div { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px; }
+  dt { font-size:2.4rem; font-weight:700; color:var(--teal); } dd { margin:0; color:var(--muted); }
+  footer { color:var(--muted); font-size:.85rem; padding:40px 24px; border-top:1px solid var(--line); }
+  @media (max-width:800px) { .hero, .row, .flip { grid-template-columns:1fr; } .flip > div { order:0; } }
+</style>

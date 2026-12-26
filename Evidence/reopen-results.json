@@ -1,0 +1,27 @@
+{
+	"results": [
+		{
+			"name": "reopen: demo call persisted as Departed",
+			"passed": true,
+			"detail": "Departed"
+		},
+		{
+			"name": "reopen: invoice total unchanged",
+			"passed": true,
+			"detail": "{\"number\":\"INV-2027-0321\",\"total\":6470.94,\"calls\":355,\"events\":1587}"
+		},
+		{
+			"name": "reopen: record counts unchanged",
+			"passed": true,
+			"detail": "355"
+		},
+		{
+			"name": "reopen: seeding again changes nothing",
+			"passed": true,
+			"detail": ""
+		}
+	],
+	"failed": 0,
+	"total": 4,
+	"passed": 4
+}
